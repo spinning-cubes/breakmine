@@ -1,0 +1,8 @@
+{
+	"credit": "Created by JamieCubed",
+	"parent": "minecraft:block/walls/misc/template_wall_post",
+	"textures": {
+		"top": "block/mossy_stone_bricks_pillar_top",
+		"post": "block/mossy_stone_bricks_pillar"
+	}
+}

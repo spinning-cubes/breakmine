@@ -1,0 +1,11 @@
+{
+    "server": "127.0.0.1",
+    "port": 9000,
+    "ignore": [
+        "node_modules/*",
+        ".git/*",
+        "*.pyc",
+        "__pycache__/*",
+        ".rsp_config.json"
+    ]
+}

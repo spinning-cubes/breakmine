@@ -1,0 +1,17 @@
+{
+	"credit": "Made with Blockbench",
+	"parent": "minecraft:item/generated",
+	"textures": {
+		"layer0": "item/chain"
+	},
+	"display": {
+		"gui": {
+			"rotation": [-15.85, -8.1, -17.86],
+			"translation": [0.25, -0.75, 0],
+			"scale": [1.1, 1.1, 1.1]
+		},
+		"fixed": {
+			"rotation": [0, 0, 20]
+		}
+	}
+}

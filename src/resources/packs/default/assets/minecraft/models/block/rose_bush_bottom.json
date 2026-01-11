@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross_rose_bush_bottom",
+  "textures": {
+    "cross": "minecraft:block/rose_bush_bottom"
+  }
+}

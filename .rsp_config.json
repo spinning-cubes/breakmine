@@ -1,0 +1,16 @@
+{
+    "server": "10.0.0.35",
+    "port": 9000,
+    "ignore": [
+        "node_modules/*",
+        ".git/*",
+        "*.pyc",
+        "__pycache__/*",
+        "src/skins/*",
+        "src/resources/GUI Perfected/*",
+        "src/resources/packs/*",
+        "*.mp4",
+        "*.mov",
+        "src/resources/Fresh Textures (legacy).zip"
+    ]
+}

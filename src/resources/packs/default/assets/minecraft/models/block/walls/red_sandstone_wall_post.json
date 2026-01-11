@@ -1,0 +1,8 @@
+{
+	"credit": "Created by JamieCubed",
+	"parent": "minecraft:block/walls/misc/template_wall_post",
+	"textures": {
+		"top": "block/red_sandstone_top",
+		"post": "block/red_sandstone"
+	}
+}

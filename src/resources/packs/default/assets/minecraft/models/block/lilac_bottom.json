@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross_lilac_bottom",
+  "textures": {
+    "cross": "minecraft:block/lilac_bottom"
+  }
+}

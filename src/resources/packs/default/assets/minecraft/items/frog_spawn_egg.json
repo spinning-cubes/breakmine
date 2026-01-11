@@ -1,0 +1,42 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:frog/variant",
+    "cases": [
+      {
+        "when": "minecraft:cold",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/frog_spawn_egg/cold"
+        }
+      },
+      {
+        "when": "minecraft:temperate",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/frog_spawn_egg/temperate"
+        }
+      },
+      {
+        "when": "minecraft:warm",
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/frog_spawn_egg/warm"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:condition",
+      "property": "minecraft:extended_view",
+      "on_true": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/frog_spawn_egg_extended"
+      },
+      "on_false": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/frog_spawn_egg"
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+	"pack": {
+		"pack_format": 20,
+		"supported_formats": {
+			"min_inclusive": 34,
+			"max_inclusive": 255
+		},
+		"description": "§7• A pack by §cRagon                 §7• Cutting Edge V2"
+	}
+}

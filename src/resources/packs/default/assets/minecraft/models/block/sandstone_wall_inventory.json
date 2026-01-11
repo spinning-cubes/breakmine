@@ -1,0 +1,10 @@
+{
+	"credit": "Created by JamieCubed",
+	"parent": "minecraft:block/walls/misc/wall_inventory",
+	"textures": {
+		"post_top": "block/sandstone_top",
+		"post_side": "block/sandstone",
+		"wall_top": "block/sandstone_top",
+		"wall_side": "block/sandstone_wall"
+	}
+}

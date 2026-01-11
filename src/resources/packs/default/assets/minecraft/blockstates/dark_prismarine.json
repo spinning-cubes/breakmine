@@ -1,0 +1,12 @@
+{
+    "variants": {
+        "": [
+		{ "model": "block/dark_prismarine", "weight": 50 },
+		{ "model": "block/dark_prismarine_1", "weight": 50 },
+		{ "model": "block/dark_prismarine_2", "weight": 3 },
+		{ "model": "block/dark_prismarine_3", "weight": 7 },
+		{ "model": "block/dark_prismarine_4", "weight": 10 },
+		{ "model": "block/dark_prismarine_5", "weight": 30 }
+		]
+    }
+}

@@ -1,0 +1,161 @@
+{
+	"credit": "Made with Blockbench",
+	"textureSize": [128, 64],
+	"models": [
+		{
+			"part": "front",
+			"id": "front",
+			"invertAxis": "xy",
+			"translate": [0, -8, 0],
+			"rotate": [0, -180, 0],
+			"submodels": [
+				{
+					"id": "boat_animation",
+					"invertAxis": "xy",
+					"translate": [0, 8, 0],
+					"boxes": [
+						{"coordinates": [-9, -5, 14, 18, 6, 2], "textureOffset": [0, 19]}
+					],
+					"submodels": [
+						{
+							"id": "back_pannel",
+							"invertAxis": "xy",
+							"translate": [0, 0, 0],
+							"rotate": [0, -180, 0],
+							"boxes": [
+								{"coordinates": [-8, -5, 14, 16, 6, 2], "textureOffset": [0, 27]}
+							]
+						},
+						{
+							"id": "sides",
+							"invertAxis": "xy",
+							"translate": [0, 0, 0],
+							"rotate": [0, 90, 0],
+							"boxes": [
+								{"coordinates": [-14, -5, 8, 28, 6, 2], "textureOffset": [0, 35]}
+							],
+							"submodels": [
+								{
+									"id": "sides2",
+									"invertAxis": "xy",
+									"translate": [0, -8, 0],
+									"rotate": [0, -180, 0],
+									"boxes": [
+										{"coordinates": [-14, 3, 8, 28, 6, 2], "textureOffset": [0, 43]}
+									]
+								}
+							]
+						},
+						{
+							"id": "base",
+							"invertAxis": "xy",
+							"translate": [0, 0, 0],
+							"rotate": [-90, -90, 0],
+							"boxes": [
+								{"coordinates": [-14, -8, -8, 28, 16, 3], "textureOffset": [0, 0]}
+							]
+						}
+					]
+				}
+			],
+			"animations": [
+				{
+					"this.tx": 0,
+					"this.ty": 2,
+					"this.tz": -15,
+					"this.rx": 0,
+					"this.ry": 0,
+					"this.rz": 0,
+					"boat_animation.rx": "if(is_ridden, 0, is_in_water, sin((time + todeg(abs(pos_y+pos_x))) / clamp(random(), 12, 26))/75, 0)",
+					"boat_animation.rz": "if(is_ridden, 0, is_in_water, sin((time + todeg(abs(pos_y+pos_x))) / clamp(random(), 19, 21))/25, 0)",
+					"paddle_left_animation.ry": "if(is_ridden, 0, is_in_water, (boat_animation.rx + boat_animation.rx), 0)",
+					"paddle_right_animation.ry": "if(is_ridden, 0, is_in_water, (boat_animation.rx + boat_animation.rx), 0)",
+					"paddle_left_animation.ty": "if(is_ridden, 0, is_in_water, -boat_animation.rz * 10, 0)",
+					"paddle_right_animation.ty": "if(is_ridden, 0, is_in_water, boat_animation.rz * 10, 0)",
+					"paddle_left_animation.tz": "if(is_ridden, 0, is_in_water, -boat_animation.rz * 10, 0)",
+					"paddle_right_animation.tz": "if(is_ridden, 0, is_in_water, boat_animation.rz * 10, 0)"
+				}
+			]
+		},
+		{
+			"part": "paddle_left",
+			"id": "paddle_left",
+			"invertAxis": "xy",
+			"translate": [10, -8, 2],
+			"rotate": [-124, -50, 165],
+			"submodels": [
+				{
+					"id": "paddle_left_animation",
+					"invertAxis": "xy",
+					"translate": [-10.8037, 8.9732, -1.89874],
+					"boxes": [
+						{"coordinates": [-1.2505, -1.5, -6.75, 2, 2, 18], "textureOffset": [62, 0]},
+						{"coordinates": [-0.2495, -2.5, 6.25, 1, 6, 7], "textureOffset": [62, 0]}
+					]
+				}
+			],
+			"animations": [
+				{
+					"this.tx": -11,
+					"this.ty": 0,
+					"this.tz": 2,
+					"this.rx": 0,
+					"this.ry": 0,
+					"this.rz": 0
+				}
+			]
+		},
+		{
+			"part": "paddle_right",
+			"id": "paddle_right",
+			"invertAxis": "xy",
+			"translate": [-10, -8, 2],
+			"rotate": [-124, 50, -165],
+			"submodels": [
+				{
+					"id": "paddle_right_animation",
+					"invertAxis": "xy",
+					"translate": [10.8037, 8.9732, -1.89874],
+					"boxes": [
+						{"coordinates": [-0.7505, -2.5, 6.25, 1, 6, 7], "textureOffset": [62, 20]},
+						{"coordinates": [-0.7495, -1.5, -6.75, 2, 2, 18], "textureOffset": [62, 20]}
+					]
+				}
+			],
+			"animations": [
+				{
+					"this.tx": 11,
+					"this.ty": 0,
+					"this.tz": 2,
+					"this.rx": 0,
+					"this.ry": 0,
+					"this.rz": 0
+				}
+			]
+		},
+		{
+			"part": "left",
+			"id": "left",
+			"invertAxis": "xy",
+			"translate": [0, 0, 0]
+		},
+		{
+			"part": "right",
+			"id": "right",
+			"invertAxis": "xy",
+			"translate": [0, 0, 0]
+		},
+		{
+			"part": "back",
+			"id": "back",
+			"invertAxis": "xy",
+			"translate": [0, 0, 0]
+		},
+		{
+			"part": "bottom",
+			"id": "bottom",
+			"invertAxis": "xy",
+			"translate": [0, 0, 0]
+		}
+	]
+}

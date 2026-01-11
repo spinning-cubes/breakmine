@@ -1,0 +1,46 @@
+{
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"4": "block/jukebox_bottom",
+		"6": "block/jukebox_side",
+		"8": "block/jukebox_top",
+		"9": "item/mini_disc",
+		"particle": "block/jukebox_side"
+	},
+	"elements": [
+		{
+			"from": [8, 11, 3],
+			"to": [8, 20, 13],
+			"faces": {
+				"north": {"uv": [0, 0, 0, 2.25], "texture": "#missing"},
+				"east": {"uv": [3, 4, 13, 11], "texture": "#9"},
+				"south": {"uv": [0, 0, 0, 2.25], "texture": "#missing"},
+				"west": {"uv": [3, 4, 13, 11], "texture": "#9"},
+				"up": {"uv": [0, 2.5, 0, 0], "texture": "#missing"},
+				"down": {"uv": [0, 0, 0, 2.5], "texture": "#missing"}
+			}
+		},
+		{
+			"from": [0, 0, 0],
+			"to": [16, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#6"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#6"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#6"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#6"},
+				"up": {"uv": [16, 16, 0, 0], "texture": "#8"},
+				"down": {"uv": [16, 0, 0, 16], "texture": "#4"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "jukebox_disc",
+			"origin": [0, 0, 0],
+			"color": 0,
+			"nbt": "{}",
+			"children": [0, 1]
+		}
+	]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/tinted_large_fern_bottom",
+  "textures": {
+    "cross": "minecraft:block/large_fern_bottom"
+  }
+}

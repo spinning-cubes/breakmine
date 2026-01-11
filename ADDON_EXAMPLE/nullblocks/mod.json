@@ -1,0 +1,7 @@
+{
+    "name": "Null Blocks",
+    "id": "nullblocks",
+    "version": "1.0.0",
+    "author": "Kai",
+    "description": "Blocks that don't exist will have placeholders"
+}

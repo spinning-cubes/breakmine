@@ -1,0 +1,8 @@
+{
+	"credit": "Created by JamieCubed",
+	"parent": "minecraft:block/walls/misc/template_wall_side",
+	"textures": {
+		"top": "block/bricks_wall_top",
+		"wall": "block/bricks_wall"
+	}
+}

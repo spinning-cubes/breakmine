@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/tinted_tall_grass_bottom",
+  "textures": {
+    "cross": "minecraft:block/tall_grass_bottom"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/tinted_cross_foliage",
+  "textures": {
+    "cross": "minecraft:block/bush"
+  }
+}

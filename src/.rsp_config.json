@@ -1,0 +1,10 @@
+{
+    "server": "10.0.0.35",
+    "port": 9000,
+    "ignore": [
+        "node_modules/*",
+        ".git/*",
+        "*.pyc",
+        "__pycache__/*"
+    ]
+}

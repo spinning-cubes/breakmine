@@ -1,0 +1,93 @@
+import * as THREE from "../../../../../../../../libraries/three.module.js";
+import MathHelper from "../../../../util/MathHelper.js";
+
+export default class Sphere {
+    constructor(scene, block, x, y, z, worldRenderer) {
+        this.worldRenderer = worldRenderer;
+        this.blockRenderer = this.worldRenderer.blockRenderer;
+        this.material = new THREE.MeshBasicMaterial( { color: 0xffff00 } );
+        this.geometry = new THREE.SphereGeometry(15, 32, 16);
+        this.mesh = new THREE.Mesh(this.geometry, this.material);
+        this.isRemoved = false;
+        this.block = block;
+        this.scene = scene;
+        this.group = new THREE.Object3D();
+        this.scene.add(this.group);
+        this.group.add(this.mesh);
+        this.rot_x = 0;
+        this.rot_y = 0;
+        this.rot_z = 0;
+        this.x = x;
+        this.y = y;
+        this.z = z;
+    }
+
+    log(...args) {
+        if (window.electronAPI && window.electronAPI.logToMain) {
+            window.electronAPI.logToMain('info', ...args);
+        }
+    }
+
+    safeDivide(a, b) {
+        if (b === 0 || a === 0) {
+            return 0;
+        } else {
+            return a / b;
+        }
+    }
+
+    update() {
+        if (this.isRemoved && this.mesh) {
+            this.mesh.visible = false;
+            return; 
+        }
+
+        /*this.disposeMesh(); 
+
+        this.group.visible = true;
+        this.mesh = new THREE.Mesh(this.geometry, this.material);
+        this.group.add(this.mesh);*/
+
+        if (this.mesh) {
+            this.geometry = this.mesh.geometry;
+        }
+
+        let interpolatedX = this.x;
+        let interpolatedY = this.y;
+        let interpolatedZ = this.z;
+
+        if (this.mesh) {
+            this.mesh.scale.set(1, 1, 1);
+            this.mesh.position.set(interpolatedX, interpolatedY, interpolatedZ);
+        }
+        
+        if (this.mesh) {
+            this.mesh.rotation.x = MathHelper.toRadians(this.rot_x);
+            this.mesh.rotation.y = MathHelper.toRadians(this.rot_y);
+            this.mesh.rotation.z = MathHelper.toRadians(this.rot_z);
+        }
+
+        this.group.visible = true;
+    }
+
+    disposeMesh() {
+        if (this.mesh) {
+            this.group.remove(this.mesh);
+            
+            // Dispose of the specific geometry created for this block, then clear the reference
+            if (this.geometry) {
+                this.geometry.dispose(); 
+            }
+            this.geometry = null; // Critical: Ensure the reference is cleared
+            this.mesh = null;
+        }
+    }
+
+    remove() {
+        console.log('removing mesh');
+        this.isRemoved = true;
+        this.mesh.visible = false;
+        this.disposeMesh();
+        this.scene.remove(this.mesh);
+    }
+}

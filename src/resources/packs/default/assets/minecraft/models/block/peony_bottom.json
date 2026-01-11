@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross_peony_bottom",
+  "textures": {
+    "cross": "minecraft:block/peony_bottom"
+  }
+}

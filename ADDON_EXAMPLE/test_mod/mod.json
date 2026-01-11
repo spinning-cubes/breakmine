@@ -1,0 +1,7 @@
+{
+    "name": "Test Mod",
+    "id": "testmod",
+    "version": "1.0.0",
+    "author": "Kai",
+    "description": "Server-client API testing mod"
+}

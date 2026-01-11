@@ -1,0 +1,195 @@
+{
+	"textureSize": [128, 128],
+	"models": [
+		{
+			"part": "front",
+			"id": "front",
+			"invertAxis": "xy",
+			"translate": [0, -2, 15],
+			"rotate": [0, 180, 0],
+			"animations": [
+				{
+					"boat_animation.ry": "if(is_ridden, 0, is_in_water, sin((time + todeg(abs(pos_y+pos_x))) / clamp(random(), 9, 21))/75, 0)",
+					"boat_animation.rx": "if(is_ridden, 0, is_in_water, (sin((time + todeg(abs(pos_y+pos_x))) / clamp(random(), 19, 26))/25)+0.05, 0)",
+					"paddle_left_animation.ry": "if(is_ridden, 0, is_in_water, (boat_animation.ry + boat_animation.rx), 0)",
+					"paddle_right_animation.ry": "if(is_ridden, 0, is_in_water, (boat_animation.ry + boat_animation.rx), 0)",
+					"paddle_left_animation.ty": "if(is_ridden, 0, is_in_water, -boat_animation.ry * 10, 0)",
+					"paddle_right_animation.ty": "if(is_ridden, 0, is_in_water, boat_animation.ry * 10, 0)",
+					"paddle_left_animation.tz": "if(is_ridden, 0, is_in_water, -boat_animation.ry * 10, 0)",
+					"paddle_right_animation.tz": "if(is_ridden, 0, is_in_water, boat_animation.ry * 10, 0)"
+				}
+			]
+		},
+		{
+			"part": "back",
+			"id": "back",
+			"invertAxis": "xy",
+			"translate": [4, -2, -15]
+		},
+		{
+			"part": "left",
+			"id": "left",
+			"invertAxis": "xy",
+			"translate": [9, -2, 0],
+			"rotate": [0, -90, 0],
+			"animations": [
+				{
+					"this.ry": 0
+				}
+			]
+		},
+		{
+			"part": "right",
+			"id": "right",
+			"invertAxis": "xy",
+			"translate": [-9, -2, 0],
+			"rotate": [0, 90, 0],
+			"animations": [
+				{
+					"this.ry": 0
+				}
+			]
+		},
+		{
+			"part": "bottom",
+			"id": "bottom",
+			"invertAxis": "xy",
+			"translate": [0, -8, 0],
+			"rotate": [0, -90, -90],
+			"submodels": [
+				{
+					"id": "boat_animation",
+					"invertAxis": "xy",
+					"translate": [0, 8, 0],
+					"rotate": [0, 0, -90],
+					"submodels": [
+						{
+							"id": "last",
+							"invertAxis": "xy",
+							"translate": [0, 0, 0],
+							"rotate": [0, 0, -90],
+							"boxes": [
+								{"coordinates": [-14, -8, -8, 28, 16, 3], "textureOffset": [0, 0]}
+							]
+						},
+						{
+							"id": "sides",
+							"invertAxis": "xy",
+							"translate": [0, 0, 0],
+							"rotate": [90, 0, -90],
+							"boxes": [
+								{"coordinates": [-14, -5, 8, 28, 6, 2], "textureOffset": [0, 35]},
+								{"coordinates": [-14, -5, -10, 28, 6, 2], "textureOffset": [0, 43]}
+							]
+						},
+						{
+							"id": "ends",
+							"invertAxis": "xy",
+							"translate": [0, 0, 0],
+							"rotate": [90, 0, -180],
+							"boxes": [
+								{"coordinates": [-8, -5, -16, 16, 6, 2], "textureOffset": [0, 27]},
+								{"coordinates": [-9, -5, 14, 18, 6, 2], "textureOffset": [0, 19]}
+							]
+						},
+						{
+							"id": "chest",
+							"invertAxis": "xy",
+							"translate": [0, 0, 0],
+							"rotate": [90, 0, -180],
+							"boxes": [
+								{"coordinates": [-1, 0, 1, 2, 4, 1], "textureOffset": [0, 59]},
+								{"coordinates": [-6, -5, 2, 12, 8, 12], "textureOffset": [0, 76]},
+								{"coordinates": [-6, 2, 2, 12, 5, 12], "textureOffset": [0, 59]}
+							]
+						}
+					]
+				}
+			],
+			"animations": [
+				{
+					"this.tx": 0,
+					"this.ty": 7,
+					"this.tz": 5,
+					"this.rx": 0,
+					"this.ry": 0,
+					"this.rz": 0
+				}
+			]
+		},
+		{
+			"part": "paddle_left",
+			"id": "paddle_left",
+			"invertAxis": "xy",
+			"translate": [10, -9, 3],
+			"rotate": [-124, -50, 165],
+			"submodels": [
+				{
+					"id": "paddle_left_animation",
+					"invertAxis": "xy",
+					"translate": [-10.51735, 9.25995, -3.03008],
+					"boxes": [
+						{"coordinates": [-1.2505, -0.5, -7.75, 2, 2, 18], "textureOffset": [62, 0]},
+						{"coordinates": [-0.2495, -1.5, 5.25, 1, 6, 7], "textureOffset": [62, 0]}
+					]
+				}
+			],
+			"animations": [
+				{
+					"this.tx": -10,
+					"this.ty": 1,
+					"this.tz": 3,
+					"this.rx": 0,
+					"this.ry": 0,
+					"this.rz": 0
+				}
+			]
+		},
+		{
+			"part": "paddle_right",
+			"id": "paddle_right",
+			"invertAxis": "xy",
+			"translate": [-10, -9, 3],
+			"rotate": [-124, 50, -165],
+			"submodels": [
+				{
+					"id": "paddle_right_animation",
+					"invertAxis": "xy",
+					"translate": [10.51735, 9.25995, -3.03008],
+					"boxes": [
+						{"coordinates": [-0.7505, -1.5, 5.25, 1, 6, 7], "textureOffset": [62, 20]},
+						{"coordinates": [-0.7495, -0.5, -7.75, 2, 2, 18], "textureOffset": [62, 20]}
+					]
+				}
+			],
+			"animations": [
+				{
+					"this.tx": 10,
+					"this.ty": 1,
+					"this.tz": 3,
+					"this.rx": 0,
+					"this.ry": 0,
+					"this.rz": 0
+				}
+			]
+		},
+		{
+			"part": "chest_base",
+			"id": "chest_base",
+			"invertAxis": "xy",
+			"translate": [-6, -11, -2]
+		},
+		{
+			"part": "chest_lid",
+			"id": "chest_lid",
+			"invertAxis": "xy",
+			"translate": [-6, -15, -2]
+		},
+		{
+			"part": "chest_knob",
+			"id": "chest_knob",
+			"invertAxis": "xy",
+			"translate": [-1, -12, -1]
+		}
+	]
+}

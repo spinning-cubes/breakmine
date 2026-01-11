@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/hanging_cross_foliage",
+  "textures": {
+    "cross": "minecraft:block/cave_vines_lit"
+  }
+}

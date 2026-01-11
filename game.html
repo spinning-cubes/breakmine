@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Breakmine</title>
+    <meta name="viewport"
+          content="user-scalable=no, initial-scale=1, maximum-scale=1, minimum-scale=1, width=device-width, height=device-height"/>
+    <link rel="shortcut icon" href="src/resources/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css"/>
+    <link rel="stylesheet" href="https://unpkg.com/98.css">
+    <style>
+        body {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+        }
+        .window {
+            position: fixed;
+            width: 500px;
+        }
+        .window .title-bar {
+            user-select: none;
+        }
+    </style>
+    <script>
+(function injectGlobalMCLogger() {
+    const globalObj = typeof window !== 'undefined' ? window : global;
+    if (globalObj.console.__isMinecraftified) return;
+
+    globalObj.mcLogHistory = [];
+    const MAX_LOGS = 20;
+
+    const original = {
+        log: globalObj.console.log,
+        info: globalObj.console.info,
+        warn: globalObj.console.warn,
+        error: globalObj.console.error
+    };
+
+    globalObj.originalConsole = original;
+
+    const colors = {
+        INFO: 'color: white; font-weight: normal !important; text-decoration: none;',
+        WARN: 'color: #FFAA00; font-weight: normal !important;',
+        ERROR: 'color: #FF5555; font-weight: normal !important;'
+    };
+
+    const getCallerFile = () => {
+        try {
+            const stack = new Error().stack.split('\n');
+            const callerLine = stack.find(line => 
+                line.includes('http') && 
+                !line.includes('getCallerFile') && 
+                !line.includes('format') && 
+                !line.includes('globalObj.console')
+            );
+            if (!callerLine) return "Client";
+            const match = callerLine.match(/\/([^\/\s?]+):(\d+):(\d+)/) || callerLine.match(/\/([^\/\s?]+):(\d+)/);
+            //return match ? `${match[1]}:${match[2]}` : "Client";
+            return match ? `${match[1].replace('.js', '')}` : "Client";
+        } catch (e) { return "Server"; }
+    };
+
+    const formatAndHideLink = (isFake, fileLoc2, level, args) => {
+        const time = new Date().toTimeString().split(' ')[0];
+        const fileLoc = isFake ? fileLoc2 : getCallerFile();
+        const tag = `[${time}] [${fileLoc}/${level.toUpperCase()}]:`;
+        
+        const messageString = args.map(arg => typeof arg === 'object' ? JSON.stringify(arg) : arg).join(' ');
+        globalObj.mcLogHistory.push(`${tag} ${messageString}`);
+        if (globalObj.mcLogHistory.length > MAX_LOGS) globalObj.mcLogHistory.shift();
+        console.groupCollapsed(`%c${tag} ${messageString}`, colors[level.toUpperCase()] || colors.INFO);
+        original[level](...args);
+        const trace = new Error("S");
+        original.log("Trace:", trace.stack.replace('Error: S', ''));
+        if (performance.memory) {
+            original.log("Memory Usage (at time of logging):", `${Math.round(performance.memory.usedJSHeapSize / 1048576)} MB`);
+        }
+        console.groupEnd();
+    };
+
+    globalObj.console.log = (...args) => formatAndHideLink(false, null, 'info', args);
+    globalObj.console.info = (...args) => formatAndHideLink(false, null, 'info', args);
+    globalObj.console.warn = (...args) => formatAndHideLink(false, null, 'warn', args);
+    globalObj.console.error = (...args) => formatAndHideLink(false, null, 'error', args);
+    globalObj.console.fakeLog = (logL, ...args) => formatAndHideLink(true, logL, 'info', args);
+    globalObj.console.fakeError = (logL, ...args) => formatAndHideLink(true, logL, 'error', args);
+    globalObj.console.fakeWarn = (logL, ...args) => formatAndHideLink(true, logL, 'warn', args);
+
+    globalObj.console.__isMinecraftified = true;
+})();
+    </script>
+</head>
+
+<body>
+
+<span id="modload">Loading assets from server...<br></span>
+<span id="loadedmods" style="display: none;"></span>
+
+<img id="vfslogo" src="src/resources/gui/modvfs.png"/>
+    
+<audio id="background-music" loop autoplay muted>
+    <source src="src/resources/sound/spacewave.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+    const audio = document.getElementById('background-music');
+    const playMusicOnFirstClick = () => {
+        //audio.muted = false;
+        audio.play().catch(error => {
+            console.log(error.stack);
+        });
+        document.removeEventListener('click', playMusicOnFirstClick);
+    };
+    document.addEventListener('click', playMusicOnFirstClick);
+    window?.electronAPI?.onAssetRequest()
+</script>
+
+<div id="background" class="fullscreen"></div>
+
+<div id="content">
+    <div id="canvas-container" class="fullscreen"></div>
+</div>
+
+<canvas width="512", height="512" id="hidden" style="display: none;"></canvas>
+
+<div id="taskbar"></div>
+
+</body>
+
+<!-- Font -->
+<script src="src/js/net/minecraft/util/FontLoader.js"></script>
+
+<!-- Libraries -->
+<script type="module" src="libraries/pako.es5.min.js"></script>
+<script type="module" src="libraries/aes.js"></script>
+<script type="module" src="libraries/asn1.js"></script>
+<script type="module" src="libraries/bigint-mod-arith.js"></script>
+<script type="module" src="libraries/sha1.min.js"></script>
+
+<!-- Oneko -->
+<!-- <script src="oneko.js"></script> -->
+
+<!-- Breakmine -->
+<script type="module" src="src/js/Start.js"></script>
+
+</html>

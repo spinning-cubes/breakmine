@@ -1,0 +1,2397 @@
+{
+		"model": {
+		
+
+
+
+
+
+
+
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:aqua_affinity",
+		"levels": {
+		"min": 1,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/aqua_affinity_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:bane_of_arthropods",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/bane_of_arthropods_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:bane_of_arthropods",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/bane_of_arthropods_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:bane_of_arthropods",
+		"levels": 3
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/bane_of_arthropods_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:bane_of_arthropods",
+		"levels": 4
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/bane_of_arthropods_4"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:bane_of_arthropods",
+		"levels": {
+		"min": 5,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/bane_of_arthropods_5"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:breach",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/breach_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:breach",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/breach_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:breach",
+		"levels": 3
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/breach_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:breach",
+		"levels": {
+		"min": 4,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/breach_4"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:blast_protection",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/blast_protection_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:blast_protection",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/blast_protection_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:blast_protection",
+		"levels": 3
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/blast_protection_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:blast_protection",
+		"levels": {
+		"min": 4,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/blast_protection_4"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:channeling",
+		"levels": {
+		"min": 1,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/channeling_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:binding_curse",
+		"levels": {
+		"min": 1,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/binding_curse_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:density",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/density_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:density",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/density_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:density",
+		"levels": 3
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/density_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:density",
+		"levels": 4
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/density_4"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:density",
+		"levels": {
+		"min": 5,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/density_5"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:depth_strider",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/depth_strider_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:depth_strider",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/depth_strider_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:depth_strider",
+		"levels": {
+		"min": 3,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/depth_strider_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:efficiency",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/efficiency_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:efficiency",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/efficiency_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:efficiency",
+		"levels": 3
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/efficiency_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:efficiency",
+		"levels": 4
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/efficiency_4"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:efficiency",
+		"levels": {
+		"min": 5,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/efficiency_5"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:feather_falling",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/feather_falling_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:feather_falling",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/feather_falling_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:feather_falling",
+		"levels": 3
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/feather_falling_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:feather_falling",
+		"levels": {
+		"min": 4,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/feather_falling_4"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:fire_aspect",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/fire_aspect_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:fire_aspect",
+		"levels": {
+		"min": 2,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/fire_aspect_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:fire_protection",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/fire_protection_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:fire_protection",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/fire_protection_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:fire_protection",
+		"levels": 3
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/fire_protection_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:fire_protection",
+		"levels": {
+		"min": 4,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/fire_protection_4"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:flame",
+		"levels": {
+		"min": 1,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/flame_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:fortune",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/fortune_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:fortune",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/fortune_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:fortune",
+		"levels": {
+		"min": 3,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/fortune_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:frost_walker",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/frost_walker_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:frost_walker",
+		"levels": {
+		"min": 2,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/frost_walker_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:impaling",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/impaling_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:impaling",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/impaling_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:impaling",
+		"levels": 3
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/impaling_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:impaling",
+		"levels": 4
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/impaling_4"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:impaling",
+		"levels": {
+		"min": 5,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/impaling_5"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:infinity",
+		"levels": {
+		"min": 1,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/infinity_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:knockback",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/knockback_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:knockback",
+		"levels": {
+		"min": 2,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/knockback_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:looting",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/looting_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:looting",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/looting_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:looting",
+		"levels": {
+		"min": 3,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/looting_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:loyalty",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/loyalty_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:loyalty",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/loyalty_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:loyalty",
+		"levels": {
+		"min": 3,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/loyalty_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:luck_of_the_sea",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/luck_of_the_sea_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:luck_of_the_sea",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/luck_of_the_sea_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:luck_of_the_sea",
+		"levels": {
+		"min": 3,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/luck_of_the_sea_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:lure",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/lure_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:lure",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/lure_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:lure",
+		"levels": {
+		"min": 3,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/lure_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:mending",
+		"levels": {
+		"min": 1,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/mending_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:multishot",
+		"levels": {
+		"min": 1,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/multishot_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:piercing",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/piercing_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:piercing",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/piercing_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:piercing",
+		"levels": 3
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/piercing_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:piercing",
+		"levels": {
+		"min": 4,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/piercing_4"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:power",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/power_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:power",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/power_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:power",
+		"levels": 3
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/power_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:power",
+		"levels": 4
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/power_4"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:power",
+		"levels": {
+		"min": 5,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/power_5"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:projectile_protection",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/projectile_protection_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:projectile_protection",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/projectile_protection_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:projectile_protection",
+		"levels": 3
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/projectile_protection_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:projectile_protection",
+		"levels": {
+		"min": 4,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/projectile_protection_4"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:protection",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/protection_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:protection",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/protection_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:protection",
+		"levels": 3
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/protection_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:protection",
+		"levels": {
+		"min": 4,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/protection_4"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:punch",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/punch_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:punch",
+		"levels": {
+		"min": 2,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/punch_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:quick_charge",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/quick_charge_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:quick_charge",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/quick_charge_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:quick_charge",
+		"levels": {
+		"min": 3,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/quick_charge_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:respiration",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/respiration_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:respiration",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/respiration_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:respiration",
+		"levels": {
+		"min": 3,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/respiration_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:riptide",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/riptide_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:riptide",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/riptide_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:riptide",
+		"levels": {
+		"min": 3,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/riptide_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:sharpness",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/sharpness_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:sharpness",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/sharpness_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:sharpness",
+		"levels": 3
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/sharpness_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:sharpness",
+		"levels": 4
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/sharpness_4"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:sharpness",
+		"levels": {
+		"min": 5,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/sharpness_5"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:silk_touch",
+		"levels": {
+		"min": 1,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/silk_touch_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:smite",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/smite_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:smite",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/smite_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:smite",
+		"levels": 3
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/smite_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:smite",
+		"levels": 4
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/smite_4"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:smite",
+		"levels": {
+		"min": 5,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/smite_5"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:soul_speed",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/soul_speed_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:soul_speed",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/soul_speed_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:soul_speed",
+		"levels": {
+		"min": 3,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/soul_speed_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:sweeping_edge",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/sweeping_edge_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:sweeping_edge",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/sweeping_edge_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:sweeping_edge",
+		"levels": {
+		"min": 3,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/sweeping_edge_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:swift_sneak",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/swift_sneak_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:swift_sneak",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/swift_sneak_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:swift_sneak",
+		"levels": {
+		"min": 3,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/swift_sneak_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:thorns",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/thorns_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:thorns",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/thorns_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:thorns",
+		"levels": {
+		"min": 3,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/thorns_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:vanishing_curse",
+		"levels": {
+		"min": 1,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/vanishing_curse_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:unbreaking",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/unbreaking_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:unbreaking",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/unbreaking_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:unbreaking",
+		"levels": {
+		"min": 3,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/unbreaking_3"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:wind_burst",
+		"levels": 1
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/wind_burst_1"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:wind_burst",
+		"levels": 2
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/wind_burst_2"
+		},
+		"on_false": {
+
+
+
+		"type": "minecraft:condition",
+		"property": "minecraft:component",
+		"predicate": "minecraft:stored_enchantments",
+		"value": [
+		{
+		"enchantments": "minecraft:wind_burst",
+		"levels": {
+		"min": 3,
+		"max": 99
+		}
+		}
+		],
+		"on_true": {
+		"type": "minecraft:model",
+		"model": "minecraft:item/wind_burst_3"
+		},
+		"on_false": {
+
+
+
+		
+			
+			
+			
+			"type": "minecraft:model",
+			"model": "minecraft:item/enchanted_book"
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+		}
+	}
+}
